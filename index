@@ -1,0 +1,15 @@
+const _ = require("lodash"); // required to use lodash
+
+function RandomNumber() {
+  const Numbers = [];
+
+  while (Numbers.length < 6) { // display 6 different numbers
+    const num = _.random(1, 49); // random number between 1 and 49
+    Numbers.push(num);  // moves the generated numbers into the Numbers const that helps displays it on the RandomNumber displayed into the console.log
+
+  }
+
+  return Numbers;
+}
+
+console.log("Your Numbers are:", RandomNumber());
